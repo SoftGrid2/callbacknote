@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_message" formatted="false">Hello, this is {business_name}. I tried to call you but could not reach you. Please call back when you are free.</string>
+    <string name="channel_unanswered">Unanswered calls</string>
+    <string name="channel_unanswered_description">A reminder to send a WhatsApp message after a customer did not answer.</string>
+    <string name="channel_work">Checking calls</string>
+    <string name="channel_work_description">Shown for a moment on older Android versions while the last call is checked.</string>
+    <string name="notification_did_not_answer">%1$s did not answer</string>
+    <string name="notification_tap_to_send">Tap to send a WhatsApp message</string>
+    <string name="notification_checking_call">Checking the last call</string>
+    <string name="whatsapp" translatable="false">WhatsApp</string>
+    <string name="whatsapp_business" translatable="false">WhatsApp Business</string>
+    <string name="whatsapp_not_installed">%1$s is not installed.</string>
+</resources>

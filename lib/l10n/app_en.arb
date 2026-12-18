@@ -1,0 +1,403 @@
+{
+  "@@locale": "en",
+  "navHome": "Home",
+  "navHistory": "History",
+  "navMessages": "Messages",
+  "navSettings": "Settings",
+  "loading": "Loading",
+  "loadError": "This could not be loaded.",
+  "saveError": "This could not be saved. Try again.",
+  "tryAgain": "Try again",
+  "cancel": "Cancel",
+  "save": "Save",
+  "homeRunningSms": "Running. Unanswered calls will get an SMS.",
+  "homeRunningWhatsApp": "Running. You will get a WhatsApp reminder after unanswered calls.",
+  "homeOff": "Off. No messages will be sent.",
+  "homeAutomation": "Automatic messages",
+  "enableNeedsBusinessName": "Add your business name in Settings first.",
+  "enableNeedsMessage": "Write your message on the Messages screen first.",
+  "enableNeedsPermission": "Allow the missing access first.",
+  "homeToday": "Today",
+  "statUnanswered": "Unanswered calls",
+  "statSmsSent": "SMS sent",
+  "statChatsOpened": "WhatsApp chats opened",
+  "homeLatest": "Latest calls",
+  "homeSeeAll": "See all",
+  "recordsEmpty": "No unanswered calls yet. They will appear here after your next call.",
+  "historyToday": "Today",
+  "historyYesterday": "Yesterday",
+  "historyShowOlder": "Show older calls",
+  "smsSending": "Sending SMS",
+  "smsSent": "SMS sent",
+  "smsFailed": "SMS failed",
+  "smsSkipped": "SMS skipped",
+  "whatsAppNotified": "WhatsApp not opened yet",
+  "whatsAppChatOpened": "Chat opened",
+  "whatsAppNotInstalled": "WhatsApp not installed",
+  "whatsAppSkipped": "WhatsApp skipped",
+  "skipInvalidNumber": "Skipped: not a valid number",
+  "skipServiceNumber": "Skipped: service number",
+  "skipLandline": "Skipped: landline",
+  "skipBlocked": "Skipped: blocked number",
+  "skipNotCustomer": "Skipped: not in your customer list",
+  "skipAlreadyMessaged": "Skipped: already messaged today",
+  "skipDailyLimit": "SMS skipped: daily limit reached",
+  "messagesSms": "SMS message",
+  "messagesWhatsApp": "WhatsApp message",
+  "messagesHint": "'{business_name}' and '{time}' are filled in for each call.",
+  "messagesEmpty": "Write a message first.",
+  "messagesSave": "Save messages",
+  "messagesSaved": "Messages saved.",
+  "settingsBusiness": "Business",
+  "settingsBusinessName": "Business name",
+  "settingsBusinessNameEmpty": "Not set. Customers need to know who called.",
+  "settingsApp": "App",
+  "settingsTheme": "Theme",
+  "themeSystem": "Same as phone",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "settingsPrivacy": "Privacy",
+  "settingsPrivacyNote": "All data stays on this phone.",
+  "settingsVersion": "Version",
+  "settingsLicences": "Open source licences",
+  "onboardingStep": "Step {step} of {total}",
+  "@onboardingStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "welcomeBody1": "When a customer does not answer your call, this app sends them an SMS from your SIM.",
+  "welcomeBody2": "It also reminds you to send a WhatsApp message. WhatsApp opens with the message already typed, and you only press Send.",
+  "welcomeBody3": "Everything stays on this phone. No account is needed.",
+  "welcomeStart": "Get started",
+  "permissionsTitle": "Allow access",
+  "permissionsIntro": "Android asks about each one. You can change them later in Android settings.",
+  "permissionPhone": "Phone",
+  "permissionPhoneWhy": "To notice when a call ends.",
+  "permissionCallLog": "Call logs",
+  "permissionCallLogWhy": "To check if the customer answered your call.",
+  "permissionSms": "SMS",
+  "permissionSmsWhy": "To send the message from your SIM.",
+  "permissionNotifications": "Notifications",
+  "permissionNotificationsWhy": "To remind you to send the WhatsApp message.",
+  "permissionOverlay": "Display over other apps (optional)",
+  "permissionOverlayWhy": "To open WhatsApp by itself after a call.",
+  "permissionOverlayHint": "Android shows a list of apps. Tap {appName} there and turn it on.",
+  "@permissionOverlayHint": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "permissionGranted": "Allowed",
+  "permissionDenied": "Not allowed yet",
+  "permissionPermanentlyDenied": "Blocked. Allow it in Android settings.",
+  "permissionRestricted": "Blocked by Android. Follow the steps below.",
+  "permissionOpenSettings": "Open settings",
+  "permissionTurnOn": "Turn on",
+  "permissionsAllow": "Allow access",
+  "permissionsContinue": "Continue",
+  "permissionsDone": "Done",
+  "notNow": "Not now",
+  "pageNotOpened": "This page could not be opened on this phone.",
+  "restrictedTitle": "Allow restricted settings",
+  "restrictedWhy": "Android can block SMS and call log access for apps installed from an APK file.",
+  "restrictedStep1": "1. Tap Open app info below.",
+  "restrictedStep2": "2. Tap the three dots in the top right corner, then Allow restricted settings. Confirm with your screen lock.",
+  "restrictedStep3": "3. Open Permissions and allow SMS and Call logs. Then come back here.",
+  "restrictedNote": "The three-dot menu appears only after you have tried to allow access once.",
+  "restrictedOpenAppInfo": "Open app info",
+  "batteryTitle": "Keep the app running",
+  "batteryBody": "{brand} phones can stop apps that work in the background. Then no message is sent after a call.",
+  "@batteryBody": {
+    "placeholders": {
+      "brand": {
+        "type": "String"
+      }
+    }
+  },
+  "batteryStepsXiaomi": "Open Security, then Permissions, then Autostart, and turn it on for this app. Then open App info, Battery saver, and choose No restrictions.",
+  "batteryStepsVivo": "Open Settings, then Battery, then Background power consumption management, and allow this app. Then open i Manager, App manager, Autostart, and turn it on.",
+  "batteryStepsOppo": "Open Settings, then Battery, then App battery management. Choose this app and allow background activity and auto launch.",
+  "batteryStepsOnePlus": "Open Settings, then Battery, then Battery optimization. Choose this app and select Don''t optimize.",
+  "batteryNamesDiffer": "The names can differ a little between phone models.",
+  "batteryOpen": "Open battery settings",
+  "onboardingMessagesTitle": "Check your message",
+  "onboardingMessagesBody": "Customers who do not answer get this message. Nothing is sent until you turn it on on the Home screen.",
+  "businessNameEmpty": "Enter your business name.",
+  "onboardingFinish": "Save and finish",
+  "alertPhoneMissing": "Phone access is off. Calls cannot be checked.",
+  "alertCallLogMissing": "Call log access is off. Unanswered calls cannot be found.",
+  "alertSmsMissing": "SMS access is off. No SMS can be sent.",
+  "alertFix": "Fix this",
+  "alertNoSim": "No SIM card found. SMS cannot be sent.",
+  "alertOpenSimSettings": "Open SIM settings",
+  "alertLimitReached": "Daily SMS limit reached ({used} of {limit}). SMS starts again tomorrow.",
+  "@alertLimitReached": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "alertChangeLimit": "Change limit",
+  "alertNotificationsOff": "Notifications are off. WhatsApp reminders cannot be shown.",
+  "alertTurnOnNotifications": "Turn on notifications",
+  "dailyLimitTitle": "Daily SMS limit",
+  "dailyLimitHelp": "Most Indian plans allow 100 SMS a day. A long message can count as more than one.",
+  "dailyLimitInvalid": "Enter a number from 1 to 1000.",
+  "messagesInsertName": "Business name",
+  "messagesInsertTime": "Time",
+  "messagesInsertSemantics": "Insert {field} into the {message}",
+  "@messagesInsertSemantics": {
+    "placeholders": {
+      "field": {
+        "type": "String"
+      },
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "messagesPreview": "Preview",
+  "messagesNoBusinessName": "Your business name is not set. Add it in Settings.",
+  "smsCounter": "{characters} characters, {parts, plural, =0{no SMS} =1{1 SMS} other{{parts} SMS}}",
+  "@smsCounter": {
+    "placeholders": {
+      "characters": {
+        "type": "int"
+      },
+      "parts": {
+        "type": "int"
+      }
+    }
+  },
+  "smsCounterUnicode": "Marathi, Hindi and emoji allow 70 characters per SMS.",
+  "smsCounterWarning": "Longer than one SMS. Each customer uses {parts} SMS from your plan.",
+  "@smsCounterWarning": {
+    "placeholders": {
+      "parts": {
+        "type": "int"
+      }
+    }
+  },
+  "messagesSmsOff": "SMS is off in Settings. This text is not sent now.",
+  "messagesWhatsAppOff": "WhatsApp is off in Settings. This text is not used now.",
+  "messagesTestSms": "Send test SMS",
+  "testSmsTitle": "Send a test SMS",
+  "testSmsNumber": "Phone number",
+  "testSmsHelp": "Use your own number to see how the message arrives.",
+  "testSmsInvalid": "Enter a mobile number.",
+  "testSmsConfirm": "Send the SMS to {number}? It uses your SIM plan.",
+  "@testSmsConfirm": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "testSmsSend": "Send",
+  "testSmsSending": "Sending the test SMS",
+  "testSmsSent": "Test SMS sent.",
+  "testSmsFailed": "Test SMS not sent. {reason}",
+  "@testSmsFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "testSmsNoResult": "Android has not confirmed the SMS yet. Check the phone that should get it.",
+  "testSmsWrongNumber": "This number cannot get an SMS. Use a mobile number.",
+  "failureNoSignal": "No mobile signal.",
+  "failureNoBalance": "No SMS balance, or the operator refused it.",
+  "failurePermission": "SMS access is not allowed.",
+  "failureAirplane": "Airplane mode was on.",
+  "failureNoSim": "No SIM card was found.",
+  "failureBlockedByAndroid": "Android stopped it. This can happen after many SMS in a short time.",
+  "failureUnknown": "Android did not say why.",
+  "historySearch": "Search name or number",
+  "filterAll": "All",
+  "filterSent": "Sent",
+  "filterFailed": "Failed",
+  "filterSkipped": "Skipped",
+  "historyNoMatch": "No calls match. Try another filter or search.",
+  "moreOptions": "More options",
+  "historyExport": "Export to CSV",
+  "historyNothingToExport": "There is nothing to export yet.",
+  "historyExported": "History saved.",
+  "historyExportFailed": "The file could not be saved.",
+  "historyClear": "Clear history",
+  "historyClearTitle": "Clear history?",
+  "historyClearBody": "All call records are deleted from this phone. Today''s counts and the once-a-day rule stay.",
+  "historyClearConfirm": "Clear",
+  "historyCleared": "History cleared.",
+  "detailNumber": "Number",
+  "detailCallTime": "Call time",
+  "detailSms": "SMS",
+  "detailWhatsApp": "WhatsApp",
+  "detailReason": "Reason",
+  "detailGone": "This record was deleted.",
+  "detailInBlocked": "In your blocked list",
+  "detailInCustomers": "In your customer list",
+  "actionCall": "Call",
+  "actionSendAgain": "Send SMS again",
+  "actionOpenWhatsApp": "Open WhatsApp",
+  "actionBlock": "Add to blocked list",
+  "actionCustomer": "Add to customer list",
+  "whatsAppSendNote": "WhatsApp opens with the message typed. You press Send.",
+  "resendStarted": "Sending the SMS again.",
+  "resendLimit": "Daily SMS limit reached. Try tomorrow or raise the limit in Settings.",
+  "resendNotPossible": "This SMS cannot be sent again.",
+  "chatNotInstalled": "{app} is not installed on this phone.",
+  "@chatNotInstalled": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotPossible": "This number cannot get WhatsApp messages.",
+  "addedToBlocked": "Added to your blocked list.",
+  "addedToCustomers": "Added to your customer list.",
+  "csvDate": "Date",
+  "csvTime": "Time",
+  "csvName": "Name",
+  "csvNumber": "Number",
+  "csvSms": "SMS",
+  "csvWhatsApp": "WhatsApp",
+  "csvReason": "Reason",
+  "numbersTitle": "Numbers",
+  "numbersBlocked": "Blocked",
+  "numbersCustomers": "Customers",
+  "numbersBlockedHelp": "These numbers never get a message.",
+  "numbersCustomersHelp": "When Who gets messages is set to Only my customers, only these numbers get a message.",
+  "numbersCustomersUnused": "Who gets messages is set to Everyone except blocked numbers, so this list is not used now.",
+  "numbersSearch": "Search name or number",
+  "numbersAdd": "Add number",
+  "numbersEmptyBlocked": "No blocked numbers. Add one to stop messages to it.",
+  "numbersEmptyCustomers": "No customers yet. Add the numbers that should get messages.",
+  "numbersNoMatch": "No numbers match your search.",
+  "numbersRemove": "Remove {number}",
+  "@numbersRemove": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "numbersRemoved": "Number removed.",
+  "undo": "Undo",
+  "addBlockedTitle": "Add a blocked number",
+  "addCustomerTitle": "Add a customer",
+  "addNumberNumber": "Phone number",
+  "addNumberName": "Name (optional)",
+  "addNumberHelp": "Numbers without a country code are read as {country} numbers.",
+  "@addNumberHelp": {
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "addNumberInvalid": "This is not a valid phone number.",
+  "addNumberDuplicate": "This number is already in the list.",
+  "add": "Add",
+  "settingsMessages": "Messages",
+  "settingsSms": "Send SMS",
+  "settingsSmsHelp": "Unanswered calls get an SMS from your SIM.",
+  "settingsWhatsApp": "WhatsApp reminder",
+  "settingsWhatsAppHelp": "A notification opens the chat with the message typed.",
+  "settingsNeedOneChannel": "Keep SMS or WhatsApp on, or turn off automatic messages on Home first.",
+  "settingsSim": "SIM for SMS",
+  "simSameAsCall": "Same SIM as the call",
+  "simSlot": "SIM {slot}",
+  "@simSlot": {
+    "placeholders": {
+      "slot": {
+        "type": "int"
+      }
+    }
+  },
+  "simSlotNamed": "SIM {slot}: {name}",
+  "@simSlotNamed": {
+    "placeholders": {
+      "slot": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "simNotInPhone": "Not in this phone now",
+  "simNeedsPhone": "SIM names show after Phone access is allowed.",
+  "settingsWhatsAppApp": "WhatsApp app",
+  "whatsAppName": "WhatsApp",
+  "whatsAppBusinessName": "WhatsApp Business",
+  "notInstalled": "Not installed",
+  "settingsWhatsAppMissing": "{app} is not installed. SMS still works.",
+  "@settingsWhatsAppMissing": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsOpenWhatsApp": "Open WhatsApp by itself",
+  "settingsOpenWhatsAppHelp": "Only when the phone is unlocked. Otherwise you get the notification.",
+  "settingsOpenWhatsAppNeeds": "Needs Display over other apps.",
+  "settingsSendingMode": "Who gets messages",
+  "modeEveryone": "Everyone except blocked numbers",
+  "modeCustomers": "Only my customers",
+  "settingsDailyLimitValue": "{limit} SMS a day",
+  "@settingsDailyLimitValue": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsCountry": "Default country",
+  "settingsCountryValue": "{name} (+{code})",
+  "@settingsCountryValue": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "countrySearch": "Search country",
+  "countryNoMatch": "No country matches.",
+  "settingsPhone": "Phone",
+  "settingsGroupNumbers": "Numbers",
+  "settingsPermissions": "Permissions",
+  "permissionsAllAllowed": "All needed access is allowed.",
+  "permissionsSomeMissing": "Some access is missing. Tap to fix.",
+  "settingsBattery": "Battery",
+  "batteryUnrestricted": "Android does not limit the app.",
+  "batteryRestricted": "Android may stop the app in the background. Tap to change.",
+  "settingsNumbers": "Blocked and customer numbers",
+  "settingsHowItWorks": "How it works",
+  "howItWorksIntro": "After an outgoing call that was not answered, the app sends your SMS and shows a WhatsApp reminder.",
+  "howItWorksLimits": "Good to know",
+  "howBusy": "A call also counts as not answered if the customer is busy, the phone is switched off, or you cut the call early.",
+  "howSimPlan": "SMS uses your SIM plan, and the plan''s daily limit applies.",
+  "howConfirm": "Android may ask you to confirm if many SMS are sent in a short time.",
+  "howForceStop": "If you force-stop the app, it does not work until you open it again.",
+  "howWhatsApp": "WhatsApp messages need you to press Send. The app never sends them by itself.",
+  "howOncePerDay": "Each number gets at most one message a day.",
+  "historySelectHint": "Choose a call to see its details."
+}

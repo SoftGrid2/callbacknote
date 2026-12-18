@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The only place where the app name is set. Flutter reads it from here too. -->
+    <string name="app_name" translatable="false">CallBack Note</string>
+</resources>
